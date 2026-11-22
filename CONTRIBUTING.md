@@ -72,6 +72,7 @@ backend/
   app/auth/            пароли, сессии, защита от подбора, зависимости проверки прав
   app/sync/            комнаты досок и реестр подключений
   app/access.py        правила доступа к доскам
+  app/files.py         картинки и вложения досок на диске
   app/models.py        таблицы
   app/main.py          сборка приложения FastAPI
   app/cli.py           serve, create-admin
@@ -79,6 +80,7 @@ backend/
 frontend/src/
   config.ts            адреса сервера и ключи хранилища браузера
   model/ recognition/ editor/ canvas/ collab/ auth/ pages/ ui/
+  files/
 docs/                  руководство пользователя и эксплуатация
 ```
 
