@@ -76,6 +76,7 @@ backend/
   app/files.py         картинки и вложения досок на диске
   app/comments.py      комментарии в обсуждениях, уведомления о них
   app/mentions.py      @упоминания коллег в комментариях
+  app/versions.py      версии досок и срок их хранения
   app/models.py        таблицы
   app/main.py          сборка приложения FastAPI
   app/cli.py           serve, create-admin
@@ -83,7 +84,7 @@ backend/
 frontend/src/
   config.ts            адреса сервера и ключи хранилища браузера
   model/ recognition/ editor/ canvas/ collab/ auth/ pages/ ui/
-  files/ comments/ notifications/ templates/
+  files/ comments/ notifications/ versions/ templates/
 docs/                  руководство пользователя и эксплуатация
 ```
 
