@@ -85,7 +85,7 @@ frontend/src/
   config.ts            адреса сервера и ключи хранилища браузера
   model/ recognition/ editor/ canvas/ collab/ auth/ pages/ ui/
   files/ comments/ notifications/ versions/ templates/
-docs/                  руководство пользователя и эксплуатация
+docs/                  руководство пользователя, эксплуатация и модель угроз
 ```
 
 Подробно о слоях и решениях — в [ARCHITECTURE.md](ARCHITECTURE.md).
