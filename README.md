@@ -46,6 +46,7 @@ HTTPS, обновление, резервное копирование и вос
 | --- | --- | --- |
 | `POSTGRES_PASSWORD` | — | пароль базы данных |
 | `WHATEVER_PORT` | `8080` | порт приложения на сервере |
+| `WHATEVER_BIND_ADDRESS` | `0.0.0.0` | `127.0.0.1`, если перед приложением прокси с TLS на том же сервере |
 | `WHATEVER_COOKIE_SECURE` | `false` | `true`, если приложение открывают по HTTPS |
 | `WHATEVER_SESSION_TTL_DAYS` | `30` | сколько дней действует вход |
 | `WHATEVER_LOG_FORMAT` | `text` | `json` для сборщиков журналов |
