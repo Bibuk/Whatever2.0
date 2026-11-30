@@ -85,7 +85,7 @@ backend/
 frontend/src/
   config.ts            адреса сервера и ключи хранилища браузера
   model/ recognition/ editor/ canvas/ collab/ auth/ pages/ ui/
-  files/ comments/ notifications/ versions/ templates/
+  files/ comments/ notifications/ versions/ templates/ boardIcons/
 docs/                  руководство пользователя, эксплуатация и модель угроз
 ```
 
